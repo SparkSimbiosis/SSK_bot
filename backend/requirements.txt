@@ -1,0 +1,36 @@
+# FastAPI и веб-сервер
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.12.1
+
+# Excel и данные
+pandas==1.5.3
+openpyxl==3.1.2
+
+# Чертежи
+ezdxf==1.1.0
+matplotlib==3.7.1
+Pillow==9.5.0
+reportlab==4.0.7
+
+# Storage
+boto3==1.29.7
+
+# Celery (для асинхронных задач)
+celery==5.3.4
+redis==5.0.1
+
+# Auth (будущее)
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utils
+python-dotenv==1.0.0
+python-multipart==0.0.6
+

@@ -1,0 +1,191 @@
+.drawing-panel {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.drawing-panel-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #666;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.drawing-panel-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+.drawing-tab {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+
+.drawing-tab:hover {
+  color: #374151;
+  background: #f3f4f6;
+}
+
+.drawing-tab.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+.drawing-view-container {
+  min-height: 400px;
+}
+
+.drawing-view {
+  width: 100%;
+}
+
+.drawing-view-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.drawing-canvas {
+  position: relative;
+  background: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  overflow: auto;
+  min-height: 400px;
+}
+
+/* Dimension lines */
+.verticaldimensionline {
+  position: absolute;
+  background: #000;
+  width: 1px;
+}
+
+.horizontaldimensionline {
+  position: absolute;
+  background: #000;
+  height: 1px;
+}
+
+.verticaldimensionlable,
+.horizontaldimensionlable {
+  position: absolute;
+  color: #000;
+  font-size: 11px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+/* Arrows */
+.arrowleft,
+.arrowright,
+.arrowtop,
+.arrowbottom {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+.arrowleft {
+  border-width: 4px 8px 4px 0;
+  border-color: transparent #000 transparent transparent;
+}
+
+.arrowright {
+  border-width: 4px 0 4px 8px;
+  border-color: transparent transparent transparent #000;
+}
+
+.arrowtop {
+  border-width: 0 4px 8px 4px;
+  border-color: transparent transparent #000 transparent;
+}
+
+.arrowbottom {
+  border-width: 8px 4px 0 4px;
+  border-color: #000 transparent transparent transparent;
+}
+
+/* Rack elements */
+.stellag,
+.shelfstellag {
+  position: absolute;
+  background: #d1d5db;
+  border: 1px solid #9ca3af;
+  box-sizing: border-box;
+}
+
+.shelfstellagleftbeam,
+.shelfstellagtopbeam,
+.shelfstellagrightbeam,
+.shelfstellagbottombeam {
+  position: absolute;
+  background: #9ca3af;
+  border: 1px solid #6b7280;
+  box-sizing: border-box;
+}
+
+.stellag-front-beam-top,
+.stellag-front-beam-bottom,
+.stellag-front,
+.stellag-front-last,
+.shelf-stellag-front-beam-top {
+  position: absolute;
+  background: #e5e7eb;
+  border: 1px solid #9ca3af;
+  box-sizing: border-box;
+}
+
+.sfd,
+.sfdtop {
+  position: absolute;
+  border: 1px dashed #6b7280;
+  box-sizing: border-box;
+}
+
+.verticalbeam,
+.shelfverticalbeam {
+  position: absolute;
+  background: #4b5563;
+  width: 4px;
+  box-sizing: border-box;
+}
+
+.exparea {
+  position: absolute;
+  background: #fafafa;
+  border: 1px dashed #d1d5db;
+  box-sizing: border-box;
+}
+
+.storarea {
+  position: absolute;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+}
+
+.loadingheightdimension,
+.spaceabowdimensions,
+.heightdimensions,
+.sfdlastheight {
+  position: absolute;
+  box-sizing: border-box;
+}
+
